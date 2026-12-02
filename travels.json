@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T09:24:54.529Z",
+ "updated": "2026-12-02T16:08:23.696Z",
  "counties": {
   "南投縣": [
+   {
+    "type": "reel",
+    "title": "你知道玉山旁的「塔塔加」嗎？🌲#塔塔加 #登山 #旅行 #南投 #taiwan",
+    "url": "https://www.instagram.com/reel/DgcOqHKha7K/",
+    "img": "ig/17970790359200110.jpg",
+    "date": "2026-12-02T09:29:21+0000",
+    "place": "塔塔加"
+   },
    {
     "type": "reel",
     "title": "不選合歡山與阿里山，我選擇去塔塔加！🌲",
@@ -417,6 +425,13 @@
     "place": "合歡"
    },
    {
+    "type": "video",
+    "id": "iz8j8VfjhLA",
+    "title": "我在合歡山與菜車最親密的距離。#合歡山 #武嶺 #機車旅行 #合歡山公路 #南投 #旅行 #台灣 #賴同學",
+    "date": "2026-06-07T07:56:13Z",
+    "place": "合歡"
+   },
+   {
     "type": "post",
     "title": "逃離／Escape",
     "url": "https://www.instagram.com/p/DZPoYWsice3/",
@@ -632,6 +647,13 @@
    },
    {
     "type": "video",
+    "id": "YdhrS0J1I_s",
+    "title": "東埔深山裡的彩虹瀑布Part1：深山裡的彩虹。#彩虹瀑布 #東埔 #南投 #信義鄉 #東埔部落 #旅行 #登山 #瀑布",
+    "date": "2026-03-27T11:14:44Z",
+    "place": "東埔"
+   },
+   {
+    "type": "video",
     "id": "QyFzE_Vv9NU",
     "title": "走訪東埔部落的後山：尋找傳說能在瀑布之下看見彩虹的「彩虹瀑布」！｜南投信義 東埔部落｜塔塔加&東埔兩天一夜 DAY2【賴同學 Student Lai】",
     "date": "2026-03-27T09:09:09Z",
@@ -694,6 +716,13 @@
     "place": "玉山"
    },
    {
+    "type": "video",
+    "id": "ju8Fhz8m_As",
+    "title": "全家衝新中橫公路去爬麟趾山Part3：台21線141k。#阿里山山脈 #新中橫公路 #新中橫 #機車旅行 #機車 #風景 #南投 #信義鄉 #賴同學 #塔塔加",
+    "date": "2026-03-19T12:51:20Z",
+    "place": "塔塔加"
+   },
+   {
     "type": "reel",
     "title": "朋友說塔塔加有阿里山拍起來好看嗎？",
     "url": "https://www.instagram.com/reel/DWD6j16iU3o/",
@@ -702,12 +731,26 @@
     "place": "塔塔加"
    },
    {
+    "type": "video",
+    "id": "aVUlZ4t3km4",
+    "title": "全家衝新中橫去爬麟趾山Part2：新中橫公路。#新中橫公路 #信義鄉 #機車旅行 #機車 #台21線 #旅行 #南投 #賴同學",
+    "date": "2026-03-18T09:26:02Z",
+    "place": "信義鄉"
+   },
+   {
     "type": "post",
     "title": "塔塔加／Tataka",
     "url": "https://www.instagram.com/p/DWBSQ_6iV-f/",
     "img": "ig/17930930295209218.jpg",
     "date": "2026-03-18T09:04:13+0000",
     "place": "塔塔加"
+   },
+   {
+    "type": "video",
+    "id": "yNr7mvdbDZ4",
+    "title": "全家衝新中橫公路去爬麟趾山Part 1：啟程。#機車旅行 #爬山 #新中橫公路 #麟趾山 #塔塔加 #玉山 #爬山 #旅行",
+    "date": "2026-03-17T09:40:38Z",
+    "place": "玉山"
    },
    {
     "type": "video",
@@ -726,10 +769,52 @@
    },
    {
     "type": "video",
+    "id": "_CVmmEgtkWY",
+    "title": "水社大山Part2：土地公廟登山口起登！#水社大山 #登山 #爬山 #山 #自然 #日月潭",
+    "date": "2026-02-09T12:35:24Z",
+    "place": "日月潭"
+   },
+   {
+    "type": "video",
+    "id": "714Gv66ealM",
+    "title": "水社大山Part1：水社大山的歷史。#水社大山 #日月潭 #登山 #爬山 #南投 #山 #自然 #風景",
+    "date": "2026-02-07T12:27:54Z",
+    "place": "日月潭"
+   },
+   {
+    "type": "video",
     "id": "zbb3DwBxOUk",
     "title": "登上日月潭最高峰！因為太過凶險而被小百岳除名？陡的上去抖的下來 叫大山的真的都不簡單啊！｜南投魚池 水社大山｜【賴同學 Student Lai】",
     "date": "2026-02-07T12:01:47Z",
     "place": "日月潭"
+   },
+   {
+    "type": "video",
+    "id": "V0AWbnW1xhY",
+    "title": "騎車挑戰一日爬完塔塔加五連峰。#塔塔加 #玉山國家公園 #登山 #自然 #旅行 #爬山 #風景 #山 #健行 #景點 #南投 #hiking  #travel #taiwan",
+    "date": "2026-01-20T09:09:57Z",
+    "place": "玉山"
+   },
+   {
+    "type": "video",
+    "id": "ty8r2_qwc7E",
+    "title": "一日塔塔加五連峰Part3：抵達塔塔加。#塔塔加 #登山 #爬山 #旅行 #排雲登山服務中心 #自然 #大鐵杉 #玉山國家公園 #風景 #hiking #nature #taiwan",
+    "date": "2026-01-15T07:27:39Z",
+    "place": "玉山"
+   },
+   {
+    "type": "video",
+    "id": "qGBxRVzvxAI",
+    "title": "一日塔塔加五連峰Part2：騎車前往塔塔加。#塔塔加 #新中橫公路 #南投 #機車旅行 #機車 #風景 #爬山 #登山 #山 #nature #travel #taiwan #hiking",
+    "date": "2026-01-12T10:12:28Z",
+    "place": "塔塔加"
+   },
+   {
+    "type": "video",
+    "id": "WGEJYqE0gDw",
+    "title": "一日塔塔加五連峰Part1：塔塔加五連峰。#塔塔加 #玉山國家公園 #山 #登山 #爬山 #玉山 #自然 #旅行 #南投 #景點 #hiking #nature #taiwan",
+    "date": "2026-01-11T09:37:16Z",
+    "place": "玉山"
    },
    {
     "type": "video",
@@ -740,10 +825,31 @@
    },
    {
     "type": "video",
+    "id": "WgtVMv-hICY",
+    "title": "霧雨繚繞的合歡山與清境 Part3：清境民宿的日出！🌄 #日出 #清境 #合歡山 #自然 #風景 #旅遊 #旅行 #nature #sunrise #taiwan",
+    "date": "2025-12-29T11:31:04Z",
+    "place": "合歡"
+   },
+   {
+    "type": "video",
     "id": "7J38nG_FZsM",
     "title": "騎車帶父母來去武嶺淋雨？下雨天騎車來去清境住一晚，沒想到竟然還看到了日出！？｜南投仁愛 合歡山 清境 武嶺｜【賴同學 Student Lai】",
     "date": "2025-12-27T12:00:16Z",
     "place": "合歡"
+   },
+   {
+    "type": "video",
+    "id": "ahyGWY3pl38",
+    "title": "二戰結束後，「八通關古道」的荒廢與重生。🌲 #八通關古道 #八通關 #東埔 #山 #登山 #爬山 #自然 #旅行 #mountains #hiking #taiwan #shorts",
+    "date": "2025-12-01T09:54:25Z",
+    "place": "東埔"
+   },
+   {
+    "type": "video",
+    "id": "lXV-WgqFAa8",
+    "title": "「八通關古道」在台灣橫跨百年的歷史。⛰️ #八通關古道 #山 #自然 #登山 #爬山 #旅行 #南投 #台灣 #景點 #登山景點 #mountains #naturelovers #shorts",
+    "date": "2025-11-29T12:33:27Z",
+    "place": "南投縣"
    },
    {
     "type": "video",
@@ -775,6 +881,13 @@
    },
    {
     "type": "video",
+    "id": "MRAisH_6fGo",
+    "title": "【合歡山清境】合歡山清境的兩天奇幻之旅！看星空和看日出一次達成！！跟著賴同學遊台灣~",
+    "date": "2025-08-09T10:00:43Z",
+    "place": "合歡"
+   },
+   {
+    "type": "video",
     "id": "rXcAeiNMrQ4",
     "title": "趁著難得沒下雨的天氣，來去日月潭繞一圈！遇到施工、三寶還有山道猴子！？｜文武廟 & 向山遊客中心｜獨旅系列 ep. 18【賴同學 Student Lai】",
     "date": "2025-08-03T10:01:11Z",
@@ -796,6 +909,13 @@
    },
    {
     "type": "video",
+    "id": "Td5R8ykt6oc",
+    "title": "夜衝合歡山🔥第一人稱感受清晨南投台14甲的景色。#騎車 #合歡山 #騎行 #機車 #夜衝 #motovlog #motorcycle #rider #ride #roadtrip #shorts",
+    "date": "2025-07-25T10:14:33Z",
+    "place": "合歡"
+   },
+   {
+    "type": "video",
     "id": "8aBKdPg7bUM",
     "title": "【夜衝合歡山】 第一人稱感受清晨南投台14甲的風景｜沉靜式騎車：台14甲｜KYMCO Krv180 & DJI Action 5Pro｜騎行純享 ep.10【賴同學 Student Lai】",
     "date": "2025-07-25T10:00:28Z",
@@ -803,10 +923,24 @@
    },
    {
     "type": "video",
+    "id": "K9yEg16a9pk",
+    "title": "第一人稱感受傍晚南投台14甲的風景。#機車 #騎行 #騎車 #旅行 #krv #djiaction5pro #dji #motovlog #motorcycle #ride  #shorts",
+    "date": "2025-07-22T10:24:57Z",
+    "place": "南投縣"
+   },
+   {
+    "type": "video",
     "id": "-k1LMgz17h4",
     "title": "【傍晚台14甲】 第一人稱感受傍晚南投台14甲的風景｜沉靜式騎車：台14甲｜KYMCO Krv180 & DJI Action 5Pro｜騎行純享 ep.9【賴同學 Student Lai】",
     "date": "2025-07-22T10:00:01Z",
     "place": "南投縣"
+   },
+   {
+    "type": "video",
+    "id": "HgEbduD2_5E",
+    "title": "獨自一人漫步在清境，彷彿置身夢幻的國度。#清境 #山 #自然 #旅行 #風景 #mountains #nature #scenery #travel #taiwan #shorts #fyp",
+    "date": "2025-07-20T05:46:48Z",
+    "place": "清境"
    },
    {
     "type": "video",
@@ -841,6 +975,13 @@
     "id": "QvQfGQCaFMU",
     "title": "【騎行純享】陰天裡的騎行漫遊，最終與見了美麗的夕陽！｜沉靜式騎車：台16線 — 台21線｜ KYMCO Krv180 & DJI Action 5Pro 【4K 2160p】",
     "date": "2025-06-23T09:45:42Z",
+    "place": "日月潭"
+   },
+   {
+    "type": "video",
+    "id": "RTXsK93Expc",
+    "title": "南投去哪兒？來去日月潭看金針花！#金針花 #日月潭 #南投 #花海 #旅行 #機車 #景點 #機車旅行 #賴同學 #roadtrip #motovlog #ride #shorts #fyp",
+    "date": "2025-06-21T09:53:13Z",
     "place": "日月潭"
    },
    {
@@ -965,6 +1106,13 @@
     "url": "https://www.instagram.com/reel/DdrBa4CpdE0/",
     "img": "ig/17933119221398861.jpg",
     "date": "2026-09-24T13:50:06+0000",
+    "place": "太魯閣"
+   },
+   {
+    "type": "video",
+    "id": "i_AkAf2b26w",
+    "title": "在中橫公路花蓮太魯閣，見證大自然的鬼斧神工。🛵⛰️ #花蓮 #太魯閣 #機車旅行 #中橫公路 #dji #台灣 #賴同學",
+    "date": "2026-09-24T02:49:38Z",
     "place": "太魯閣"
    },
    {
@@ -1198,6 +1346,27 @@
    },
    {
     "type": "video",
+    "id": "s9RtydYwld8",
+    "title": "我想我找到了那片最美的雲海。#雲海 #自然 #風景 #旅行 #山 #登山 #爬山 #雲林 #大尖山步道 #hiking #travel #taiwan",
+    "date": "2026-01-30T09:42:57Z",
+    "place": "雲林縣"
+   },
+   {
+    "type": "video",
+    "id": "lMHALozXluw",
+    "title": "去爬雲林縣內最高的小百岳，欣賞沿途多變的景觀。#石壁山 #小百岳 #山 #自然 #旅行 #風景 #登山 #爬山 #雲林  #hiking #travel #taiwan",
+    "date": "2026-01-27T09:45:50Z",
+    "place": "雲林縣"
+   },
+   {
+    "type": "video",
+    "id": "wSUzgfhgMRo",
+    "title": "雲嘉五連峰Part1：影片精華。#雲嘉五連峰 #大尖山 #二尖山 #馬鞍山 #梨子腳山 #太平山 #山 #登山 #爬山 #雲林 #嘉義 #自然 #小百岳",
+    "date": "2026-01-03T13:14:24Z",
+    "place": "太平山"
+   },
+   {
+    "type": "video",
     "id": "uAd_AqC3UFM",
     "title": "從雲林沿著山稜徒步走進嘉義！一條茶園、竹林和雲海交錯的山脈縱走路線！沿途的美景真的會讓你捨不得離開啊！ ｜雲林古坑 & 嘉義梅山 雲嘉五連峰｜【賴同學 Student Lai】",
     "date": "2026-01-03T12:01:57Z",
@@ -1230,6 +1399,13 @@
     "title": "颱風過後再次騎車上山，山變得如何了？滿地都是泥土和落石！？｜雲林古坑 & 南投桶頭｜獨旅系列 ep. 17【賴同學 Student Lai】",
     "date": "2025-07-26T10:01:09Z",
     "place": "古坑"
+   },
+   {
+    "type": "video",
+    "id": "3ycFpFoCQBU",
+    "title": "聽著流水聲，夏天也不自覺的涼爽了起來。#夏天 #溪流 #河流 #自然 #步道 #森林 #summer #river #stream #forest #nature #travel #shorts",
+    "date": "2025-07-16T09:49:09Z",
+    "place": "雲林縣"
    },
    {
     "type": "video",
@@ -1296,6 +1472,13 @@
    },
    {
     "type": "video",
+    "id": "zvZqczKQ4Nw",
+    "title": "新影片！來去水濂洞尋找美猴王！#登山 #機車 #旅行 #自然 #探險 #攝影 #hiking #nature #motorcycle #travel #photography #shorts",
+    "date": "2025-05-07T10:27:42Z",
+    "place": "雲林縣"
+   },
+   {
+    "type": "video",
     "id": "XioFay8unAs",
     "title": "【獨旅系列】來去草嶺水濂洞步道尋找美猴王 | 階梯攀爬量已達上限【CC字幕】",
     "date": "2025-05-07T10:17:18Z",
@@ -1348,6 +1531,13 @@
     "id": "7XvSN3HxDHI",
     "title": "【機車旅行】雲林➡️屏東。兩天一夜的機車騎行之旅（上）。",
     "date": "2025-01-12T14:16:48Z",
+    "place": "雲林縣"
+   },
+   {
+    "type": "video",
+    "id": "M2Db_RzLX5s",
+    "title": "#雲海 #機車 #旅行 #攝影 #雲林 #台灣 #taiwan #travel #motovlog #mountain #clouds #beautiful #nature #shorts",
+    "date": "2025-01-05T03:43:19Z",
     "place": "雲林縣"
    }
   ],
@@ -1480,6 +1670,13 @@
     "place": "阿里山"
    },
    {
+    "type": "video",
+    "id": "ju8Fhz8m_As",
+    "title": "全家衝新中橫公路去爬麟趾山Part3：台21線141k。#阿里山山脈 #新中橫公路 #新中橫 #機車旅行 #機車 #風景 #南投 #信義鄉 #賴同學 #塔塔加",
+    "date": "2026-03-19T12:51:20Z",
+    "place": "塔塔加"
+   },
+   {
     "type": "reel",
     "title": "隱藏在雲霧中的電塔。而在塔之上會是什麼樣的風景呢？",
     "url": "https://www.instagram.com/reel/DV5lA2ACdPm/",
@@ -1528,11 +1725,10 @@
     "place": "嘉義縣"
    },
    {
-    "type": "post",
-    "title": "森林鐵路／Forest Railway",
-    "url": "https://www.instagram.com/p/DU290LTiSFm/",
-    "img": "ig/18116487703526861.jpg",
-    "date": "2026-02-17T12:21:43+0000",
+    "type": "video",
+    "id": "D98BAojhs3Y",
+    "title": "阿拔泉獨立山Part1：本集精華。#阿拔泉山 #獨立山 #登山 #爬山 #登山步道 #旅行 #風景 #嘉義",
+    "date": "2026-02-16T09:58:06Z",
     "place": "嘉義縣"
    },
    {
@@ -1544,10 +1740,31 @@
    },
    {
     "type": "video",
+    "id": "DUbruWN1l1o",
+    "title": "雲嘉五連峰Part2：抵達二尖山。#二尖山 #雲嘉五連峰 #登山 #爬山 #山 #自然 #雲海 #風景 #旅行 #嘉義",
+    "date": "2026-01-04T11:53:47Z",
+    "place": "嘉義縣"
+   },
+   {
+    "type": "video",
+    "id": "wSUzgfhgMRo",
+    "title": "雲嘉五連峰Part1：影片精華。#雲嘉五連峰 #大尖山 #二尖山 #馬鞍山 #梨子腳山 #太平山 #山 #登山 #爬山 #雲林 #嘉義 #自然 #小百岳",
+    "date": "2026-01-03T13:14:24Z",
+    "place": "太平山"
+   },
+   {
+    "type": "video",
     "id": "uAd_AqC3UFM",
     "title": "從雲林沿著山稜徒步走進嘉義！一條茶園、竹林和雲海交錯的山脈縱走路線！沿途的美景真的會讓你捨不得離開啊！ ｜雲林古坑 & 嘉義梅山 雲嘉五連峰｜【賴同學 Student Lai】",
     "date": "2026-01-03T12:01:57Z",
     "place": "古坑"
+   },
+   {
+    "type": "video",
+    "id": "OtP6Eh8DrPw",
+    "title": "阿里山的日出真的太美了！🌄 #阿里山 #日出 #自然 #旅行 #旅遊 #景點 #shortvideo #naturelovers #youtubeshorts",
+    "date": "2025-11-22T14:15:40Z",
+    "place": "阿里山"
    },
    {
     "type": "video",
@@ -1603,6 +1820,13 @@
     "id": "JvMjF50J7gA",
     "title": "不看Google地圖成功抵達了白水湖壽島！？｜不看Google地圖去旅行：出發去看海 ep.1（下）【CC字幕】【賴同學 Student Lai】",
     "date": "2025-07-08T10:00:36Z",
+    "place": "嘉義縣"
+   },
+   {
+    "type": "video",
+    "id": "HqrLztTrrro",
+    "title": "🔥歷經千辛萬苦終於抵達嘉義白水湖！！#機車旅行 #白水湖 #嘉義 #景點 #旅行 #騎行 #賴同學 #motovlog #roadtrip #ride #travel #shorts",
+    "date": "2025-07-07T08:18:44Z",
     "place": "嘉義縣"
    },
    {
@@ -1811,6 +2035,13 @@
     "place": "谷關"
    },
    {
+    "type": "video",
+    "id": "YqH45CLmWj8",
+    "title": "我的第一座谷關七雄：成功站上了白毛山的稜線！#白毛山 #山 #登山 #爬山 #旅行 #風景 #自然 #谷關 #谷關七雄",
+    "date": "2026-02-28T08:15:04Z",
+    "place": "谷關"
+   },
+   {
     "type": "reel",
     "title": "跟著我的視角，一分鐘帶你去往白毛山。",
     "url": "https://www.instagram.com/reel/DVQbFzYgW1x/",
@@ -1827,11 +2058,25 @@
     "place": "谷關"
    },
    {
+    "type": "video",
+    "id": "FEGXh_9u7xk",
+    "title": "第一座谷關七雄：前往谷關！#旅行 #機車旅行 #騎車去爬山 #登山 #爬山 #旅遊 #風景",
+    "date": "2026-02-24T12:59:50Z",
+    "place": "谷關"
+   },
+   {
     "type": "post",
     "title": "白毛山／Baimao Mountain",
     "url": "https://www.instagram.com/p/DVIzZtfCbc4/",
     "img": "ig/17886424947445826.jpg",
     "date": "2026-02-24T10:37:03+0000",
+    "place": "谷關"
+   },
+   {
+    "type": "video",
+    "id": "_wPaCJnylsM",
+    "title": "我的第一座谷關七雄：白毛山。#白毛山 #谷關 #谷關七雄 #登山 #爬山 #旅行 #台中 #taiwan #hiking",
+    "date": "2026-02-23T12:16:15Z",
     "place": "谷關"
    },
    {
@@ -1864,6 +2109,13 @@
     "title": "騎車騎2個小時來去爬我的第一座「谷關七雄」！看到白毛山那「絕美的稜線」真的超值得！｜台中谷關 白毛山｜【賴同學 Student Lai】",
     "date": "2026-02-21T12:00:15Z",
     "place": "谷關"
+   },
+   {
+    "type": "video",
+    "id": "uX1G8h97mSk",
+    "title": "出發前往台中「新田登山步道」！🌲#登山 #爬山 #小百岳 #台中 #景點 #旅行 #機車 #登山步道 #登山景點 #dji #vlog",
+    "date": "2025-12-22T09:17:33Z",
+    "place": "臺中市"
    },
    {
     "type": "video",
@@ -1966,6 +2218,13 @@
    },
    {
     "type": "video",
+    "id": "P7DNOW99T6k",
+    "title": "#屏東 #大海 #天空 #公路 #機車 #旅行 #旅遊 #攝影 #sea #sky #motorcycle #travel #photography #dji #taiwan #shorts",
+    "date": "2025-01-17T09:53:41Z",
+    "place": "屏東縣"
+   },
+   {
+    "type": "video",
     "id": "EhdFO44TxxM",
     "title": "【機車旅行】DAY2 屏東➡️雲林。二天一夜的機車騎行之旅（下）。「風景很美，風也很大。」",
     "date": "2025-01-13T16:36:53Z",
@@ -1977,6 +2236,15 @@
     "title": "【機車旅行】雲林➡️屏東。兩天一夜的機車騎行之旅（上）。",
     "date": "2025-01-12T14:16:48Z",
     "place": "屏東縣"
+   }
+  ],
+  "宜蘭縣": [
+   {
+    "type": "video",
+    "id": "wSUzgfhgMRo",
+    "title": "雲嘉五連峰Part1：影片精華。#雲嘉五連峰 #大尖山 #二尖山 #馬鞍山 #梨子腳山 #太平山 #山 #登山 #爬山 #雲林 #嘉義 #自然 #小百岳",
+    "date": "2026-01-03T13:14:24Z",
+    "place": "太平山"
    }
   ],
   "苗栗縣": [
@@ -2008,15 +2276,81 @@
  "unmatched": [
   {
    "type": "video",
+   "id": "Z8pluwmlha0",
+   "title": "一日爬山賞花之旅Part 2：走進石壁山嘉南雲峰步道幽靜的竹林。#石壁山 #嘉南雲峰 #石壁 #竹林 #步道 #登山 #爬山 #旅行 #風景 #hiking #travel",
+   "date": "2026-03-10T12:04:40Z"
+  },
+  {
+   "type": "video",
+   "id": "uAcLK9pTg0U",
+   "title": "雲嘉五連峰Part3：馬鞍山和梨子腳山間的夢幻茶園。#雲海 #雲嘉五連峰 #自然 #風景 #登山 #爬山 #山",
+   "date": "2026-01-06T11:23:04Z"
+  },
+  {
+   "type": "video",
+   "id": "EnC1k14LNfk",
+   "title": "感受著清晨森林間透出的陽光。#自然 #森林 #自然音 #陽光 #風景 #登山 #nature #naturelovers",
+   "date": "2025-12-25T11:59:55Z"
+  },
+  {
+   "type": "video",
+   "id": "HkLOkyXO4fM",
+   "title": "台21線新中橫公路的壯闊山景⛰️ #新中橫公路 #機車 #騎車 #機車旅行 #台21線 #風景 #motovlog #shorts",
+   "date": "2025-11-25T14:30:12Z"
+  },
+  {
+   "type": "video",
    "id": "oZGUp1Beybo",
    "title": "挑戰人生中的第一座小百岳！竟然一次就爬了兩座！？就算遇到路障也無法阻擋我要攻頂的心！｜大尖山 & 二尖山｜【賴同學 Student Lai】",
    "date": "2025-09-06T10:01:22Z"
   },
   {
    "type": "video",
+   "id": "xJCNIPr2zzc",
+   "title": "#後灣沙灘 #海 #夕陽 #天空 #沙灘 #旅行 #賴同學 #sea #sunset #sky #beach #travel #nature #shorts #fyp",
+   "date": "2025-07-06T12:57:51Z"
+  },
+  {
+   "type": "video",
+   "id": "PuEDYoegXyk",
+   "title": "🛵 第一人稱感受西螺大橋上的風景 #機車 #旅行 #攝影 #風景 #賴同學 #motovlog #motorcycle #ride #rider #roadtrip #shorts #fyp",
+   "date": "2025-07-03T09:39:23Z"
+  },
+  {
+   "type": "video",
+   "id": "UzLQapDSJO8",
+   "title": "陰天裡的騎行漫遊~ #騎行 #機車 #旅行 #公路旅行 #motovlog #motorcycle #roadtrip #ride #rider #dji #krv #shorts #fyp",
+   "date": "2025-06-23T09:57:27Z"
+  },
+  {
+   "type": "video",
+   "id": "RjqGyr3NQu4",
+   "title": "你會想在雨天中騎車嗎？#雨 #機車 #旅行 #山 #賴同學 #rain #ride #rider #mountains #travel #motovlog #motorcycle #shorts",
+   "date": "2025-06-13T10:04:05Z"
+  },
+  {
+   "type": "video",
    "id": "EADR4wjVwwQ",
    "title": "【獨旅系列】走進潛藏在山中的神秘部落「得恩亞納」！備受感悟的一集！ | 來吉村 塔山群峰 多林聯絡道 得恩亞納 | 部落之旅（二）【CC字幕】",
    "date": "2025-05-28T09:56:05Z"
+  },
+  {
+   "type": "video",
+   "id": "sPq5V91-pC4",
+   "title": "對自然保有最純真的嚮往。#機車 #騎行 #自然 #旅行 #攝影 #motovlog #rider #nature #beautiful #photography #dji #fyp #shorts",
+   "date": "2025-04-25T11:35:54Z"
+  },
+  {
+   "type": "video",
+   "id": "owWt2wjYPGQ",
+   "title": "#機車 #旅行 #西螺大橋 #motorcycle #rider #bridge #travel #fyp",
+   "date": "2024-12-04T07:49:35Z"
+  },
+  {
+   "type": "video",
+   "id": "igNMY6-xY8A",
+   "title": "Riding Record with DJI ACTION 5 Pro #bicycle #daily #record #rider #dji #shorts #shortvideo",
+   "date": "2024-11-21T06:59:11Z"
   },
   {
    "type": "reel",
