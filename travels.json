@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:34:41.110Z",
+ "updated": "2026-12-05T02:28:20.383Z",
  "counties": {
   "南投縣": [
    {
@@ -1361,6 +1361,14 @@
   ],
   "嘉義縣": [
    {
+    "type": "reel",
+    "title": "我在嘉義發現了日出時的「金色茶山」！",
+    "url": "https://www.instagram.com/reel/DghY3x9TEgQ/",
+    "img": "ig/17973550143206216.jpg",
+    "date": "2026-12-04T09:37:30+0000",
+    "place": "嘉義縣"
+   },
+   {
     "type": "post",
     "title": "金色茶山／Golden Tea Mountain",
     "url": "https://www.instagram.com/p/DgKFF1JkZ67/",
@@ -1525,14 +1533,6 @@
     "url": "https://www.instagram.com/reel/DVBHlEMgfLh/",
     "img": "ig/18391515877147686.jpg",
     "date": "2026-02-21T11:01:15+0000",
-    "place": "嘉義縣"
-   },
-   {
-    "type": "post",
-    "title": "山的低語／The whisper of the mountain",
-    "url": "https://www.instagram.com/p/DU5oObRiTFc/",
-    "img": "ig/17909626455338283.jpg",
-    "date": "2026-02-18T13:10:47+0000",
     "place": "嘉義縣"
    },
    {
