@@ -50,9 +50,9 @@
     <a href="#top" class="font-serif font-bold text-forest">賴同學 <span class="font-sans font-light text-sm text-ink/60">Student Lai</span></a>
     <ul class="hidden sm:flex gap-6 text-sm">
       <li><a class="hover:text-clay" href="#about">關於我</a></li>
+      <li><a class="hover:text-clay" href="#map">足跡</a></li>
       <li><a class="hover:text-clay" href="#videos">影片</a></li>
       <li><a class="hover:text-clay" href="#gallery">作品</a></li>
-      <li><a class="hover:text-clay" href="#map">足跡</a></li>
       <li><a class="hover:text-clay" href="#shop">明信片</a></li>
       <li><a class="hover:text-clay" href="#contact">聯絡</a></li>
     </ul>
@@ -99,6 +99,34 @@
   </div>
 </section>
 
+<!-- ========== 足跡地圖 ========== -->
+<section id="map" class="max-w-6xl mx-auto px-5 py-24 fade">
+  <p class="text-moss tracking-widest text-sm mb-2">MAP</p>
+  <h2 class="font-serif text-3xl font-bold text-forest mb-3">台灣足跡地圖</h2>
+  <p class="text-ink/70 mb-10">綠色是我去過的縣市，點擊即可放大，查看我在當地發布的貼文與旅行影片。</p>
+  <div class="grid lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] gap-8 items-start">
+    <div class="relative rounded-2xl bg-white shadow overflow-hidden">
+      <svg id="twMap" viewBox="0 0 520 680" class="w-full h-auto block" role="img" aria-label="台灣地圖"><g id="twLayer"></g></svg>
+      <p id="mapMsg" class="absolute inset-0 flex items-center justify-center text-sm text-ink/50">地圖載入中…</p>
+    </div>
+    <div id="mapPanel" class="min-w-0 scroll-mt-20">
+      <div id="mapIntro">
+        <p class="text-sm text-ink/60 mb-4">點擊地圖上的綠色縣市，或直接選擇：</p>
+        <div id="mapChips" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div id="mapDetail" class="hidden">
+        <div class="flex items-end justify-between mb-5">
+          <div><h3 id="mapTitle" class="font-serif text-2xl font-bold text-forest"></h3><p id="mapCount" class="text-sm text-ink/60 mt-1"></p></div>
+          <button id="mapBack" class="text-sm text-clay hover:underline">← 回到全台灣</button>
+        </div>
+        <div id="mapTabs" class="flex flex-wrap gap-2 mb-4"></div>
+        <div class="marquee"><div id="mapTrack" class="track"></div></div>
+        <p class="text-xs text-ink/50 mt-4">可左右滑動或拖曳，點擊卡片即前往原本的 Instagram 貼文、Reels 或 YouTube 影片。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ========== 3. 精選影片 ========== -->
 <section id="videos" class="bg-white py-24 fade">
   <div class="max-w-6xl mx-auto px-5">
@@ -129,34 +157,6 @@
   </figure>
   <button id="lbNext" class="absolute right-3 sm:right-8 text-white text-4xl p-3" aria-label="下一張">›</button>
 </div>
-
-<!-- ========== 足跡地圖 ========== -->
-<section id="map" class="max-w-6xl mx-auto px-5 py-24 fade">
-  <p class="text-moss tracking-widest text-sm mb-2">MAP</p>
-  <h2 class="font-serif text-3xl font-bold text-forest mb-3">台灣足跡地圖</h2>
-  <p class="text-ink/70 mb-10">綠色是我去過的縣市，點擊即可放大，查看我在當地發布的貼文與旅行影片。</p>
-  <div class="grid lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] gap-8 items-start">
-    <div class="relative rounded-2xl bg-white shadow overflow-hidden">
-      <svg id="twMap" viewBox="0 0 520 680" class="w-full h-auto block" role="img" aria-label="台灣地圖"><g id="twLayer"></g></svg>
-      <p id="mapMsg" class="absolute inset-0 flex items-center justify-center text-sm text-ink/50">地圖載入中…</p>
-    </div>
-    <div id="mapPanel" class="min-w-0 scroll-mt-20">
-      <div id="mapIntro">
-        <p class="text-sm text-ink/60 mb-4">點擊地圖上的綠色縣市，或直接選擇：</p>
-        <div id="mapChips" class="flex flex-wrap gap-2"></div>
-      </div>
-      <div id="mapDetail" class="hidden">
-        <div class="flex items-end justify-between mb-5">
-          <div><h3 id="mapTitle" class="font-serif text-2xl font-bold text-forest"></h3><p id="mapCount" class="text-sm text-ink/60 mt-1"></p></div>
-          <button id="mapBack" class="text-sm text-clay hover:underline">← 回到全台灣</button>
-        </div>
-        <div id="mapTabs" class="flex flex-wrap gap-2 mb-4"></div>
-        <div class="marquee"><div id="mapTrack" class="track"></div></div>
-        <p class="text-xs text-ink/50 mt-4">可左右滑動或拖曳，點擊卡片即前往原本的 Instagram 貼文、Reels 或 YouTube 影片。</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ========== 5. 明信片商品 ========== -->
 <section id="shop" class="bg-forest text-white py-24 fade">
@@ -468,18 +468,21 @@ const travelCard = it => {
   $('#mapBack').addEventListener('click', reset);
 })();
 
-// 商品
+// 商品：點圖片或「蝦皮購買」前往購買頁；「詢問」直接開啟 IG 私訊。沒填 shopUrl 時只顯示「私訊選購」
 $('#shopGrid').innerHTML = PRODUCTS.map(p => {
-  const link = p.shopUrl || IG_DM;
-  const label = p.shopUrl ? '蝦皮購買' : '私訊選購';
+  const buy = p.shopUrl || IG_DM;
+  const buttons = p.shopUrl
+    ? `<a href="${p.shopUrl}" target="_blank" rel="noopener" class="px-5 py-2 rounded-full bg-forest text-white text-sm hover:bg-clay transition">蝦皮購買</a>
+       <a href="${IG_DM}" target="_blank" rel="noopener" class="px-4 py-2 rounded-full border border-forest/40 text-forest text-sm hover:bg-forest hover:text-white transition">詢問</a>`
+    : `<a href="${IG_DM}" target="_blank" rel="noopener" class="px-5 py-2 rounded-full bg-forest text-white text-sm hover:bg-clay transition">私訊選購</a>`;
   return `<article class="bg-white text-ink rounded-2xl overflow-hidden shadow-lg flex flex-col">
-    <div class="aspect-[3/2] overflow-hidden"><img src="${p.img}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-700"></div>
+    <a href="${buy}" target="_blank" rel="noopener" aria-label="${p.name}" class="block aspect-[3/2] overflow-hidden"><img src="${p.img}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-700"></a>
     <div class="p-5 flex flex-col flex-1">
       <h3 class="font-serif font-bold text-lg text-forest">${p.name}</h3>
       <p class="text-sm text-ink/65 mt-2 flex-1">${p.desc}</p>
-      <div class="flex items-center justify-between mt-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 mt-5">
         <span class="text-clay font-bold text-lg">${p.price}</span>
-        <a href="${link}" target="_blank" rel="noopener" class="px-5 py-2 rounded-full bg-forest text-white text-sm hover:bg-clay transition">${label}</a>
+        <div class="flex gap-2">${buttons}</div>
       </div>
     </div>
   </article>`;
