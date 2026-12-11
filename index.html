@@ -14,7 +14,7 @@
 <script>
   tailwind.config = { theme: { extend: {
     fontFamily: { sans: ['"Noto Sans TC"', 'sans-serif'], serif: ['"Noto Serif TC"', 'serif'] },
-    colors: { forest: '#2f4a3c', moss: '#6b8f71', mist: '#f4f2ec', ink: '#1c231f', clay: '#c47a4a' }
+    colors: { forest: '#2f4a3c', moss: '#6b8f71', mist: '#f4f2ec', ink: '#1c231f', clay: '#c47a4a', sage: '#e6ece3' }
   } } };
 </script>
 <style>
@@ -100,7 +100,8 @@
 </section>
 
 <!-- ========== 足跡地圖 ========== -->
-<section id="map" class="max-w-6xl mx-auto px-5 py-24 fade">
+<section id="map" class="bg-sage py-24 fade">
+  <div class="max-w-6xl mx-auto px-5">
   <p class="text-moss tracking-widest text-sm mb-2">MAP</p>
   <h2 class="font-serif text-3xl font-bold text-forest mb-3">台灣足跡地圖</h2>
   <p class="text-ink/70 mb-10">綠色是我去過的縣市，點擊即可放大，查看我在當地發布的貼文與旅行影片。</p>
@@ -125,15 +126,33 @@
       </div>
     </div>
   </div>
+  </div>
 </section>
 
 <!-- ========== 3. 精選影片 ========== -->
-<section id="videos" class="bg-white py-24 fade">
+<section id="videos" class="bg-white py-28 fade">
   <div class="max-w-6xl mx-auto px-5">
     <p class="text-moss tracking-widest text-sm mb-2">YOUTUBE</p>
     <h2 class="font-serif text-3xl font-bold text-forest mb-10">精選旅遊影片</h2>
-    <div id="videoGrid" class="grid gap-6 md:grid-cols-3"></div>
-    <div class="text-center mt-10">
+    <div class="max-w-5xl mx-auto">
+      <!-- 大畫面：點擊後才載入播放器 -->
+      <div id="videoStage" class="group relative aspect-video rounded-2xl overflow-hidden bg-black shadow-xl cursor-pointer"></div>
+      <div class="mt-6 flex items-start justify-between gap-6">
+        <div class="min-w-0">
+          <h3 id="videoTitle" class="font-serif text-xl sm:text-2xl font-bold text-forest"></h3>
+          <p id="videoDesc" class="mt-2 text-ink/65 leading-7"></p>
+        </div>
+        <!-- 切換影片 -->
+        <div id="videoNav" class="flex items-center gap-3 shrink-0">
+          <button id="videoPrev" aria-label="上一部影片" class="w-11 h-11 rounded-full border border-forest/30 text-forest hover:bg-forest hover:text-white transition flex items-center justify-center">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <span id="videoCount" class="text-sm text-ink/60 tabular-nums"></span>
+          <button id="videoNext" aria-label="下一部影片" class="w-11 h-11 rounded-full bg-forest text-white hover:bg-clay transition flex items-center justify-center">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-12">
       <a href="https://www.youtube.com/@student_lai_628" target="_blank" rel="noopener" class="text-clay font-medium hover:underline">前往 YouTube 頻道看更多 →</a>
     </div>
   </div>
@@ -256,28 +275,31 @@ $('#year').textContent = new Date().getFullYear();
 // 信箱：只顯示文字
 document.querySelectorAll('[data-email]').forEach(el => { el.textContent = EMAIL; });
 
-// 影片：點擊縮圖才載入 iframe（頁面更快）
-$('#videoGrid').innerHTML = VIDEOS.map((v, i) => {
-  const ready = !v.id.startsWith('YOUR_');
-  const thumb = ready
-    ? `<img src="https://img.youtube.com/vi/${v.id}/hqdefault.jpg" alt="${v.title}" class="w-full h-full object-cover" loading="lazy">`
-    : `<div class="w-full h-full bg-gradient-to-br from-forest to-moss"></div>`;
-  return `<article class="group rounded-2xl overflow-hidden bg-mist shadow hover:shadow-xl transition">
-    <div class="relative aspect-video bg-black cursor-pointer" data-vid="${i}">
-      ${thumb}
-      <span class="absolute inset-0 flex items-center justify-center">
-        <span class="w-16 h-16 rounded-full bg-clay/90 group-hover:scale-110 transition flex items-center justify-center text-white text-2xl pl-1">▶</span>
-      </span>
-    </div>
-    <div class="p-5"><h3 class="font-medium text-forest">${v.title}</h3><p class="text-sm text-ink/65 mt-2">${v.desc}</p></div>
-  </article>`;
-}).join('');
-document.querySelectorAll('[data-vid]').forEach(el => el.addEventListener('click', () => {
-  const v = VIDEOS[el.dataset.vid];
-  if (v.id.startsWith('YOUR_')) { window.open(SOCIAL[1].url, '_blank'); return; } // 尚未填 ID：導向頻道
-  el.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0"
+// 影片：一次顯示一支大畫面，用左右按鈕切換；點擊畫面才載入播放器（頁面更快）
+const stage = $('#videoStage');
+let vi = 0;
+function showVideo(i) {
+  vi = (i + VIDEOS.length) % VIDEOS.length;
+  const v = VIDEOS[vi], ready = !v.id.startsWith('YOUR_');
+  stage.innerHTML = (ready
+    ? `<img src="https://img.youtube.com/vi/${v.id}/maxresdefault.jpg" alt="${v.title}" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/${v.id}/hqdefault.jpg'">`
+    : `<div class="w-full h-full bg-gradient-to-br from-forest to-moss"></div>`) +
+    `<span class="absolute inset-0 flex items-center justify-center"><span class="w-20 h-20 rounded-full bg-clay/90 group-hover:scale-110 transition flex items-center justify-center text-white text-3xl pl-1">▶</span></span>`;
+  $('#videoTitle').textContent = v.title;
+  $('#videoDesc').textContent = v.desc;
+  $('#videoCount').textContent = `${vi + 1} / ${VIDEOS.length}`;
+}
+stage.addEventListener('click', () => {
+  const v = VIDEOS[vi];
+  if (v.id.startsWith('YOUR_')) { window.open(SOCIAL[1].url, '_blank'); return; }   // 尚未填 ID：導向頻道
+  if (stage.querySelector('iframe')) return;
+  stage.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${v.id}?autoplay=1&rel=0"
     title="${v.title}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-}));
+});
+$('#videoPrev').addEventListener('click', () => showVideo(vi - 1));
+$('#videoNext').addEventListener('click', () => showVideo(vi + 1));
+if (VIDEOS.length < 2) $('#videoNav').classList.add('hidden');   // 只有一支影片時不顯示切換按鈕
+showVideo(0);
 
 // 藝廊：把相片列表複製一份接在後面，捲動時才能無縫循環
 const galleryItem = (g, i, dup) => `
