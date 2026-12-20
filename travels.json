@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:03:34.688Z",
+ "updated": "2026-12-20T23:35:40.327Z",
  "counties": {
   "南投縣": [
    {
@@ -881,6 +881,14 @@
    }
   ],
   "嘉義縣": [
+   {
+    "type": "post",
+    "title": "採茶人／Tea Pickers",
+    "url": "https://www.instagram.com/p/DhKgejRo0FR/",
+    "img": "ig/18147994411608435.jpg",
+    "date": "2026-12-20T08:46:54+0000",
+    "place": "嘉義縣"
+   },
    {
     "type": "reel",
     "title": "在嘉義爬山時看見的採茶美景。🌱 #茶園 #嘉義 #旅行 #登山 #taiwan",
@@ -1846,14 +1854,6 @@
     "url": "https://www.instagram.com/reel/DVN0AZngYpC/",
     "img": "ig/18080320448357560.jpg",
     "date": "2026-02-26T09:19:39+0000",
-    "place": "谷關"
-   },
-   {
-    "type": "post",
-    "title": "白毛山／Baimao Mountain",
-    "url": "https://www.instagram.com/p/DVIzZtfCbc4/",
-    "img": "ig/17886424947445826.jpg",
-    "date": "2026-02-24T10:37:03+0000",
     "place": "谷關"
    },
    {
