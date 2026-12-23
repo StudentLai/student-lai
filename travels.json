@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-22T02:10:25.237Z",
+ "updated": "2026-12-23T00:30:39.323Z",
  "counties": {
   "南投縣": [
+   {
+    "type": "reel",
+    "title": "2026要結束了，還記得你今年騎車去過哪裡嗎？",
+    "url": "https://www.instagram.com/reel/DhPzzYxBIko/",
+    "img": "ig/18105143060383964.jpg",
+    "date": "2026-12-22T10:14:49+0000",
+    "place": "合歡"
+   },
    {
     "type": "video",
     "id": "tDv9VhvbwDw",
@@ -1849,14 +1857,6 @@
     "place": "谷關"
    },
    {
-    "type": "reel",
-    "title": "隨著山的視角望去，延綿不絕的山川宛如一幅美麗的畫作。",
-    "url": "https://www.instagram.com/reel/DVN0AZngYpC/",
-    "img": "ig/18080320448357560.jpg",
-    "date": "2026-02-26T09:19:39+0000",
-    "place": "谷關"
-   },
-   {
     "type": "video",
     "id": "BmnWUGh8bqY",
     "title": "騎車騎2個小時來去爬我的第一座「谷關七雄」！看到白毛山那「絕美的稜線」真的超值得！｜台中谷關 白毛山｜【賴同學 Student Lai】",
@@ -2018,6 +2018,13 @@
   },
   {
    "type": "reel",
+   "title": "「有些等待，本身就是一種溫柔而堅定的力量。」#旅行 #風景 #攝影 #人生 #登",
+   "url": "https://www.instagram.com/reel/DhQKNIMBulX/",
+   "img": "ig/18077104607784227.jpg",
+   "date": "2026-12-22T13:29:16+0000"
+  },
+  {
+   "type": "reel",
    "title": "「希望你今天的心情，如花朵一樣滿開。」#花 #自然 #風景 #心情 #flowe",
    "url": "https://www.instagram.com/reel/DhFpWuLBbqr/",
    "img": "ig/17903440878614078.jpg",
@@ -2092,13 +2099,6 @@
    "url": "https://www.instagram.com/reel/DVdbGb6Ab4N/",
    "img": "ig/18103478335845924.jpg",
    "date": "2026-03-04T10:50:11+0000"
-  },
-  {
-   "type": "post",
-   "title": "剛好的平淡／Just the right amount of calm",
-   "url": "https://www.instagram.com/p/DVLpjdgCcnv/",
-   "img": "ig/18571266583018691.jpg",
-   "date": "2026-02-25T13:08:43+0000"
   }
  ]
 }
