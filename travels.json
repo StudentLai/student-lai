@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-26T00:00:30.538Z",
+ "updated": "2026-12-26T23:41:39.151Z",
  "counties": {
   "南投縣": [
+   {
+    "type": "reel",
+    "title": "2026 我在台灣所拍下的風景。🇹🇼",
+    "url": "https://www.instagram.com/reel/DhaBUfDhg4L/",
+    "img": "ig/18113185913211259.jpg",
+    "date": "2026-12-26T09:27:50+0000",
+    "place": "合歡"
+   },
    {
     "type": "reel",
     "title": "再見了，我精彩的 2026。🇹🇼",
@@ -898,6 +906,14 @@
   ],
   "嘉義縣": [
    {
+    "type": "post",
+    "title": "駛過森林／Passed through the forest",
+    "url": "https://www.instagram.com/p/DhaM63Coyuo/",
+    "img": "ig/18493641127113407.jpg",
+    "date": "2026-12-26T11:03:51+0000",
+    "place": "嘉義縣"
+   },
+   {
     "type": "reel",
     "title": "再見了，我精彩的 2026。🇹🇼",
     "url": "https://www.instagram.com/reel/DhVOcw4hW3E/",
@@ -1241,6 +1257,14 @@
   "花蓮縣": [
    {
     "type": "reel",
+    "title": "2026 我在台灣所拍下的風景。🇹🇼",
+    "url": "https://www.instagram.com/reel/DhaBUfDhg4L/",
+    "img": "ig/18113185913211259.jpg",
+    "date": "2026-12-26T09:27:50+0000",
+    "place": "合歡"
+   },
+   {
+    "type": "reel",
     "title": "再見了，我精彩的 2026。🇹🇼",
     "url": "https://www.instagram.com/reel/DhVOcw4hW3E/",
     "img": "ig/17910250665354644.jpg",
@@ -1358,6 +1382,14 @@
    }
   ],
   "雲林縣": [
+   {
+    "type": "reel",
+    "title": "2026 我在台灣所拍下的風景。🇹🇼",
+    "url": "https://www.instagram.com/reel/DhaBUfDhg4L/",
+    "img": "ig/18113185913211259.jpg",
+    "date": "2026-12-26T09:27:50+0000",
+    "place": "合歡"
+   },
    {
     "type": "reel",
     "title": "再見了，我精彩的 2026。🇹🇼",
@@ -1570,14 +1602,6 @@
     "place": "古坑"
    },
    {
-    "type": "post",
-    "title": "微光／Dim Light",
-    "url": "https://www.instagram.com/p/DVf0xJ7CZQ5/",
-    "img": "ig/18042810869744030.jpg",
-    "date": "2026-03-05T09:11:33+0000",
-    "place": "古坑"
-   },
-   {
     "type": "video",
     "id": "uAd_AqC3UFM",
     "title": "從雲林沿著山稜徒步走進嘉義！一條茶園、竹林和雲海交錯的山脈縱走路線！沿途的美景真的會讓你捨不得離開啊！ ｜雲林古坑 & 嘉義梅山 雲嘉五連峰｜【賴同學 Student Lai】",
@@ -1733,6 +1757,14 @@
    }
   ],
   "臺中市": [
+   {
+    "type": "reel",
+    "title": "2026 我在台灣所拍下的風景。🇹🇼",
+    "url": "https://www.instagram.com/reel/DhaBUfDhg4L/",
+    "img": "ig/18113185913211259.jpg",
+    "date": "2026-12-26T09:27:50+0000",
+    "place": "合歡"
+   },
    {
     "type": "reel",
     "title": "再見了，我精彩的 2026。🇹🇼",
@@ -2123,13 +2155,6 @@
    "url": "https://www.instagram.com/reel/DV0Cn8GiXVk/",
    "img": "ig/18091759148117761.jpg",
    "date": "2026-03-13T05:38:01+0000"
-  },
-  {
-   "type": "reel",
-   "title": "山裡的一天，很慢，但每分每秒都很真實。",
-   "url": "https://www.instagram.com/reel/DVdbGb6Ab4N/",
-   "img": "ig/18103478335845924.jpg",
-   "date": "2026-03-04T10:50:11+0000"
   }
  ]
 }
